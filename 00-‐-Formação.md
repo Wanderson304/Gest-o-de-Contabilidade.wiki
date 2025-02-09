@@ -7,6 +7,7 @@ Associado a [Gestão FInanceira](https://github.com/Wanderson304/Gest-o-Financei
 
 [Contabilidade do Zero a Profissional - ESSENCIAL](https://www.udemy.com/course/realiza-contabilidade-essencial/?srsltid=AfmBOorcxa_Y80D1yBfBzjVmhZPW_phKaemD7Mp_s71TxdPD-F61x8yw&couponCode=2021PM25) <br>
 [Contador Independente 3.0 (Sistema Contábil grátis 6 meses)](https://www.udemy.com/course/curso-contador-independente/?srsltid=AfmBOoqwRiVrfxTehfYEXNKnFaudnSnlh7s8gqGAhTn_EpgcUG_iEu8r) <br>
+[Curso prático de contabilidade](https://viverdecontabilidade.com/pratica/) <br>
 
 Siga para [Gestão Físcal](https://github.com/Wanderson304/Gest-o-de-Contabilidade/wiki/Gest%C3%A3o-F%C3%ADscal) <br>
 
