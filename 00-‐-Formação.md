@@ -13,5 +13,5 @@ Siga para [Gestão Físcal](https://github.com/Wanderson304/Gest-o-de-Contabilid
 
 **Outros**
 
-[Formação contador Profissional](https://viverdecontabilidade.com/pratica/?utm_source=face-ads&utm_campaign=CP+Entrada+Compra+A%2B-Conjunto+de+an%C3%BAncios&utm_content=CP+Video&fbclid=IwY2xjawIMvXZleHRuA2FlbQEwAGFkaWQBqxbVxoqkmQEdz32JhJshW79NtFAuHGoUPjYUB-38QG5sARDdA-KIffzy2ll5ASiWki4E_aem_gJXFcO4ULxQzVPEBJDQYcg) <br>
+[????]() <br>
 
