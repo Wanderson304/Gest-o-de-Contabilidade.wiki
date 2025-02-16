@@ -8,6 +8,7 @@ Associado a [Concurso/Direito Tributario](https://github.com/Wanderson304/Concur
 [Reforma tributária](https://www.udemy.com/course/reforma-tributaria-fiscal-contabilidade-impostos/?couponCode=2021PM25) <br>
 [Atualização do ICMS e a Reforma tributária](https://www.udemy.com/course/atualizacao-do-icms-reforma-tributaria/?couponCode=2021PM25) <br>
 [Analista Fiscal e a Transição para Reforma tributária](https://www.udemy.com/course/analista-fiscal-e-a-transicao-para-reforma-tributaria/?couponCode=2021PM25) <br>
+[Maratona dos regimes tributários (real, presumido e simples)](https://www.udemy.com/course/calculos-tributarios-lucro-real-presumido-e-simples/?srsltid=AfmBOorhuCyKJAZlXDmPqNXripo0lqPgakWwTq_nHJmClscJkoYheCkH) <br>
 
 Siga para [Legislação Tributária](https://github.com/Wanderson304/Gest-o-de-Contabilidade/wiki/Legisla%C3%A7%C3%A3o-tributaria) <br>
 
