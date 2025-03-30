@@ -10,5 +10,7 @@ Associado a [Concurso/Direito Tributario](https://github.com/Wanderson304/Concur
 [Analista Fiscal e a Transição para Reforma tributária](https://www.udemy.com/course/analista-fiscal-e-a-transicao-para-reforma-tributaria/?couponCode=2021PM25) <br>
 [Maratona dos regimes tributários (real, presumido e simples)](https://www.udemy.com/course/calculos-tributarios-lucro-real-presumido-e-simples/?srsltid=AfmBOorhuCyKJAZlXDmPqNXripo0lqPgakWwTq_nHJmClscJkoYheCkH) <br>
 
+[[Procurar vaga de analista fiscal Junior Home Office]]
+
 Siga para [Legislação Tributária](https://github.com/Wanderson304/Gest-o-de-Contabilidade/wiki/Legisla%C3%A7%C3%A3o-tributaria) <br>
 
