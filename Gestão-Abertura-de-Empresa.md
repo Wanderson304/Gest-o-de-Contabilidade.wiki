@@ -1,0 +1,3 @@
+**Gestão Abertura de Empresa**
+
+[Gestão Abertura de Empresa](https://gjsolucoescontabeis.com.br/abertura-de-empresas/?utm_source=FB&utm_campaign=ABERTURA+DE+EMPRESAS+%5BGJ%5D+%5BSEMELHANTE%5D+28.07%7C120229959976400015&utm_medium=ABERTURA+DE+EMPRESAS+%5BSEMELHANTE%5D%7C120229959976390015&utm_content=01+CPA+Abertura%7C120229959976410015&utm_term=Others&utm_id=120229959976400015_v2_s07_e7064_sp_100&fbclid=PAQ0xDSwL6FLpleHRuA2FlbQEwAGFkaWQBqySDBFxlnwGnRwRlMf6BicDXXHIJgIw-McPN0zJG2yphWeSx0RnO4ezjdQnrfXmjSxu9hgA_aem_W77h8pm0uJLrxkOXcFLK0Q) <br>
