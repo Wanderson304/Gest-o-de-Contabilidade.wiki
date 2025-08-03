@@ -1,6 +1,7 @@
 **Gestão Fiscal**
 
 Associado a [Gest. Financeira/Gestão Físcal](https://github.com/Wanderson304/Gest-o-Financeira/wiki/06-%E2%80%90-Gest%C3%A3o-Fiscal) <br>
+Associado a [Gestão Financeira Faturamento](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Faturamento) <br>
 
 [Curso Básico de gestão FIscal](https://www.udemy.com/course/analista-fiscal-basico-de-mercado/learn/lecture/27661350#overview) <br>
 [Formação Assistente Fiscal](https://www.udemy.com/course/assistente-escrita-fiscal-impostos/?couponCode=2021PM25) <br>
