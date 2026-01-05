@@ -15,6 +15,8 @@ Associado a [Gestão FInanceira](https://github.com/Wanderson304/Gest-o-Financei
 05 - [Formação Contador Independente 3.0 (Sistema Contábil grátis 6 meses)](https://www.udemy.com/course/curso-contador-independente/?srsltid=AfmBOoqwRiVrfxTehfYEXNKnFaudnSnlh7s8gqGAhTn_EpgcUG_iEu8r) <br>
 06 - [Formação Curso prático de contabilidade](https://viverdecontabilidade.com/pratica/) - Foco em rotinas diárias<br>
 07 - [Formação Simples Nacional](https://gjsolucoescontabeis.com.br/simples-nacional/?utm_source=google&utm_campaign=23385479477&utm_medium=&utm_content=&utm_term=&keyword=&device=c&network=x&gad_source=1&gad_campaignid=23385483977&gbraid=0AAAAAooidSzbVEkwD98hzJOdeCvCYnz4D&gclid=CjwKCAiA09jKBhB9EiwAgB8l-ETLqeECwX4a6K9mk86NeaF1KNwuIMwAUjZUKdEsoUl9UlcglYHPuhoC64IQAvD_BwE) <br>
+08 - [Formação Administração de MEI - Módulo I](https://www.youtube.com/watch?v=TneeYpWsHBo&list=PLHGhyJo8a3XnVPZY9dUyPLpxMsW4JQNo1) <br>
+09 - [Formação Administração de MEI - Módulo II](https://www.youtube.com/watch?v=g8sK88PZqA0&list=PLssBzn9Tcv4FCJXwkPT_sBLe-jsFhCiKQ) <br>
 
 Para Wanderson - Siga para [Gestão Físcal](https://github.com/Wanderson304/Gest-o-de-Contabilidade/wiki/Gest%C3%A3o-F%C3%ADscal) <br>
 Para Neilane - Volte para [Formação em contabilidade](https://github.com/Wanderson304/Gestao-Publica/wiki/01-%E2%80%90-Forma%C3%A7%C3%A3o-%E2%80%90-B%C3%A1sica) <br>
