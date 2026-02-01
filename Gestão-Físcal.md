@@ -4,6 +4,7 @@ Associado a [Gest. Financeira/Gestão Físcal](https://github.com/Wanderson304/G
 Associado a [Gestão Financeira Faturamento](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Faturamento) <br>
 
 [Curso Básico de gestão FIscal](https://www.udemy.com/course/analista-fiscal-basico-de-mercado/learn/lecture/27661350#overview) <br>
+[Curso de Rotinas Fiscais](https://www.desenvolvecursos.com/rotinas-fiscais.html?utm_source=facebook&utm_medium=social&utm_campaign=05%5BRotinasFiscais%5D-Conversao&utm_term=AbertoAdvantage+&utm_content=ADS5_rotinasfiscais&utm_id=120239828157660511&fbclid=IwY2xjawPrtpFleHRuA2FlbQEwAGFkaWQBqy3LwWqbz3NydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR5SC3CW8ZY6zusraQt5Zo4X1wizkhbOadT2gKrRPC9NwKmRrKmYa1EYPtml2g_aem_xsXqg-SIY17vHpinzjwkIw) <br>
 [Formação Assistente Fiscal](https://www.udemy.com/course/assistente-escrita-fiscal-impostos/?couponCode=2021PM25) <br>
 [Formação Analista Fiscal Tributário Versão 2.0](https://www.udemy.com/course/formacao-analista-fiscal-tributario-key-user-sap/?srsltid=AfmBOoqfXKjbdEqd-wfLqm8VLwoDi_QZ-OcvSY79nuDzMu2jsp5LeX2-&couponCode=2021PM25) <br>
 
