@@ -5,3 +5,4 @@
 [Professor Loberto Sasaki](https://www.instagram.com/lobertosasakioficial/) - [[Contabilidade e Tributação]] <br>
 [Gjsolucoescontabeis](https://gjsolucoescontabeis.com.br/) <br>
 [Professor Fellipe Guerra](https://www.youtube.com/@ProfessorFellipeGuerra/featured) <br>
+[Leonardo Lucena | Fiscal Programador](https://www.instagram.com/fiscalprogramador/?hl=pt-br&g=5) - Automação fiscal <br>
