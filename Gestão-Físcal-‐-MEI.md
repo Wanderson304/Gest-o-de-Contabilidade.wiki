@@ -27,3 +27,7 @@
 **Declaração anual de faturamento**
 
 [Declaração anual de faturamento](https://www.youtube.com/watch?v=Gds9-vNKmvA) <br>
+
+**Outros***
+
+[MEI - Como SOLICITAR A INSCRIÇÃO ESTADUAL do Mei | Micro Empreendedor Individual (ATUALIZADO)](https://www.youtube.com/watch?v=pQKhEOm9C4o) <br>
