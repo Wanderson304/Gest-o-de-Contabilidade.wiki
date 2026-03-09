@@ -5,7 +5,7 @@ Associado a [GSTI-Gestao-finaceira-de-TI](https://github.com/Wanderson304/GSTI-G
 Associado a [Concurso/Contabilidade Geral](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.6-Contabilidade-Geral) <br>
 Associado a [Gestão FInanceira](https://github.com/Wanderson304/Gest-o-Financeira/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o-Inicial) <br>
 
-01 - [Visão geral Analista Fiscal](https://www.udemy.com/course/draft/4122424/learn/lecture/27039540?start=0#overview) - Aula 10 - ...<br>
+01 - [Visão geral Analista Fiscal](https://www.udemy.com/course/draft/4122424/learn/lecture/27039540?start=0#overview) - Aula 12 - ...<br>
 02 - [Curso Fiscal Analista ERP](https://www.youtube.com/playlist?list=PLO5rsoBNVkNrADf_9pfTlzctjO3hqHUoJ) <br>
 02 - [Curso Emissão de Nota fiscal](https://gjsolucoescontabeis.com.br/aulao-emissao-de-nf-old/?utm_source=FB&utm_medium=GP2%7C120240471838840712&utm_campaign=M%C3%8AS%2012%20-%20NF%20(RV)%2010%2F12%2F25%7C120240470007470712&utm_content=02%7C120240471838830712&utm_term=Instagram_Feed&utm_id=120240471838840712_v2_s07_e7368&fbclid=PAb21jcAOrmT1leHRuA2FlbQEwAGFkaWQBqy4SfXd4SHNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp_FvF135RsiAWAmHdPmBOtFWWSL1mUuf3wuab-3EoHKIeDx4lcd4NFVR8fSX_aem_acu81VN_5RP59bCVF8dNHw) <br>
 03 - [Formação Contabilidade do Zero a Profissional - ESSENCIAL](https://www.udemy.com/course/realiza-contabilidade-essencial/?srsltid=AfmBOorcxa_Y80D1yBfBzjVmhZPW_phKaemD7Mp_s71TxdPD-F61x8yw&couponCode=2021PM25) <br>
