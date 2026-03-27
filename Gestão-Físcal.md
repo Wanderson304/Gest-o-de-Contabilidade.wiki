@@ -17,6 +17,7 @@ Siga para [Gestão tributária](https://github.com/Wanderson304/Gest-o-de-Contab
 
 **Códigos Fiscais**
 
+[Base de CFOPs](https://www.youtube.com/watch?v=wAx_q6GA_vc&list=PLO5rsoBNVkNrADf_9pfTlzctjO3hqHUoJ&index=4) <br>
 [Lista de Códigos Fiscal de Operações e de Prestações](https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/facilitacao/anexo-ecf-cfop) <br>
 [ENTENDA O QUE É CFOP E CST DA SUA NOTA FISCAL](https://www.youtube.com/watch?v=jk_l1zFZPo8) <br>
 [Códigos Fiscais parte 1](https://www.youtube.com/watch?v=wAx_q6GA_vc&list=PLO5rsoBNVkNrADf_9pfTlzctjO3hqHUoJ&index=4) <br>
