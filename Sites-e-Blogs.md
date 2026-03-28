@@ -12,4 +12,4 @@
 [Sintegra](http://www.sintegra.gov.br/) - Situação cadastral da empresa<br>
 [Portal da Nota Fiscal Eletrônica - SVRS](https://dfe-portal.svrs.rs.gov.br/Nfe)  <br>
 [Portal de Documento Fiscal Eletronico](https://dfe-portal.svrs.rs.gov.br/) <br>
-[Siscomex](https://portalunico.siscomex.gov.br/) - Realizar consultas de NCM de produto.<br>
+[Siscomex](https://portalunico.siscomex.gov.br/classif/#/sumario?perfil=publico) - Realizar consultas de NCM de produto.<br>
