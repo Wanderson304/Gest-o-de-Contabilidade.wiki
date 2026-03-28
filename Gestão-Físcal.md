@@ -23,6 +23,10 @@ Siga para [Gestão tributária](https://github.com/Wanderson304/Gest-o-de-Contab
 [Códigos Fiscais parte 1](https://www.youtube.com/watch?v=wAx_q6GA_vc&list=PLO5rsoBNVkNrADf_9pfTlzctjO3hqHUoJ&index=4) <br>
 [Códigos Fiscais parte 2](https://www.youtube.com/watch?v=6wB_jyqxluY&list=PLO5rsoBNVkNrADf_9pfTlzctjO3hqHUoJ&index=5) <br>
 
+**CFOP**
+
+[Operação fiscal de Venda e Devolução](https://www.youtube.com/watch?v=OsWHd744VJw&list=PLO5rsoBNVkNrADf_9pfTlzctjO3hqHUoJ&index=6) <br>
+
 **Outros**
 
 [Tabela ICMS 2026: Fique por dentro das alíquotas estaduais atualizadas](https://www.taxgroup.com.br/solutions/tabela-icms-2026-fique-por-dentro-das-aliquotas-estaduais-atualizadas/) <br>
