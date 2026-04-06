@@ -31,3 +31,5 @@ Siga para [Gestão tributária](https://github.com/Wanderson304/Gest-o-de-Contab
 
 [Tabela ICMS 2026: Fique por dentro das alíquotas estaduais atualizadas](https://www.taxgroup.com.br/solutions/tabela-icms-2026-fique-por-dentro-das-aliquotas-estaduais-atualizadas/) <br>
 [O que é Chave de Acesso e XML](https://www.youtube.com/watch?v=WpbSwHFav_Y&list=PLO5rsoBNVkNrADf_9pfTlzctjO3hqHUoJ&index=7) <br>
+[Modelo de Notas fiscais](https://www.udemy.com/course/curso-de-formacao-assistente-financeiro/learn/lecture/32924998#overview) <br>
+[Quais são os tipos de notas fiscais eletrônicas?](https://www.contabilizei.com.br/contabilidade-online/tipos-de-notas-fiscais/) <br>
