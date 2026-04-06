@@ -25,6 +25,7 @@ Siga para [Gestão tributária](https://github.com/Wanderson304/Gest-o-de-Contab
 
 **CFOP**
 
+[Como usar CFOP](https://www.udemy.com/course/curso-de-formacao-assistente-financeiro/learn/lecture/32925246#overview) <br>
 [Operação fiscal de Venda e Devolução](https://www.youtube.com/watch?v=OsWHd744VJw&list=PLO5rsoBNVkNrADf_9pfTlzctjO3hqHUoJ&index=6) <br>
 
 **Outros**
