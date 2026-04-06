@@ -28,6 +28,10 @@ Siga para [Gestão tributária](https://github.com/Wanderson304/Gest-o-de-Contab
 [Como usar CFOP](https://www.udemy.com/course/curso-de-formacao-assistente-financeiro/learn/lecture/32925246#overview) <br>
 [Operação fiscal de Venda e Devolução](https://www.youtube.com/watch?v=OsWHd744VJw&list=PLO5rsoBNVkNrADf_9pfTlzctjO3hqHUoJ&index=6) <br>
 
+**CST / CSOSN**
+
+[O QUE É CST / CSOSN](https://www.udemy.com/course/curso-de-formacao-assistente-financeiro/learn/lecture/32925258#overview) <br>
+
 **Outros**
 
 [Tabela ICMS 2026: Fique por dentro das alíquotas estaduais atualizadas](https://www.taxgroup.com.br/solutions/tabela-icms-2026-fique-por-dentro-das-aliquotas-estaduais-atualizadas/) <br>
