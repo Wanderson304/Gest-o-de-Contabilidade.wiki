@@ -3,6 +3,7 @@
 Associado a [Gest. Financeira/Gestão Físcal](https://github.com/Wanderson304/Gest-o-Financeira/wiki/06-%E2%80%90-Gest%C3%A3o-Fiscal) <br>
 Associado a [Gestão Financeira Faturamento](https://github.com/Wanderson304/Gest-o-Financeira/wiki/Faturamento) <br>
 
+[Curso de Faturamento e Emissão de Nota Fiscal de Produtos](https://www.udemy.com/course/curso-de-faturamento-e-emissao-de-nota-fiscal/?srsltid=AfmBOopyDb6D64t2IeQAucfuV7_27TxiQueCK1IFYAQ--6mAwkzgIniE) <br>
 [Curso Básico de gestão FIscal](https://www.udemy.com/course/analista-fiscal-basico-de-mercado/learn/lecture/27661350#overview) <br>
 [Curso de Rotinas Fiscais](https://www.desenvolvecursos.com/rotinas-fiscais.html?utm_source=facebook&utm_medium=social&utm_campaign=05%5BRotinasFiscais%5D-Conversao&utm_term=AbertoAdvantage+&utm_content=ADS5_rotinasfiscais&utm_id=120239828157660511&fbclid=IwY2xjawPrtpFleHRuA2FlbQEwAGFkaWQBqy3LwWqbz3NydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR5SC3CW8ZY6zusraQt5Zo4X1wizkhbOadT2gKrRPC9NwKmRrKmYa1EYPtml2g_aem_xsXqg-SIY17vHpinzjwkIw) <br>
 [Formação Assistente Fiscal](https://www.udemy.com/course/assistente-escrita-fiscal-impostos/?couponCode=2021PM25) <br>
