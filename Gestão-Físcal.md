@@ -32,6 +32,12 @@ Siga para [Gestão tributária](https://github.com/Wanderson304/Gest-o-de-Contab
 **CST / CSOSN**
 
 [O QUE É CST / CSOSN](https://www.udemy.com/course/curso-de-formacao-assistente-financeiro/learn/lecture/32925258#overview) <br>
+??????
+
+**NCM**
+
+[O que é NCM](https://www.udemy.com/course/curso-de-formacao-assistente-financeiro/learn/lecture/32925430#overview) <br>
+??????
 
 **Outros**
 
