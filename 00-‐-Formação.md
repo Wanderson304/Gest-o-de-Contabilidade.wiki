@@ -5,6 +5,7 @@ Associado a [GSTI-Gestao-finaceira-de-TI](https://github.com/Wanderson304/GSTI-G
 Associado a [Concurso/Contabilidade Geral](https://github.com/Wanderson304/Concurso-Conhecimentos-Gerais/wiki/9.6-Contabilidade-Geral) <br>
 Associado a [Gestão FInanceira](https://github.com/Wanderson304/Gest-o-Financeira/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o-Inicial) <br>
 
+00 - [Introdução à Contabilidade](https://www.youtube.com/playlist?list=PLhb4WEHD7-bzTgKQF4MOM2sxBQapHhell) - [[BASE]] - ... <br>
 01 - [Visão geral Analista Fiscal](https://www.udemy.com/course/draft/4122424/learn/lecture/27039540?start=0#overview) - OK<br>
 02 - [Curso Fiscal Analista ERP](https://www.youtube.com/playlist?list=PLO5rsoBNVkNrADf_9pfTlzctjO3hqHUoJ) [[BASE]] - OK<br>
 03 - [Formação Contabilidade do Zero a Profissional - ESSENCIAL](https://www.udemy.com/course/realiza-contabilidade-essencial/?srsltid=AfmBOorcxa_Y80D1yBfBzjVmhZPW_phKaemD7Mp_s71TxdPD-F61x8yw&couponCode=2021PM25) - Sessão 2 - Aula - 10 ... <br>
